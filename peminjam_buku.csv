@@ -1,0 +1,25 @@
+tanggal,hari,kategori_buku,judul_buku,jumlah_peminjam,durasi_hari
+2026-11-02,Senin,Teknologi,Pengantar Python Dasar,12,7
+2026-11-02,Senin,Fiksi,Laskar Pelangi,15,5
+2026-11-02,Senin,Bisnis,Manajemen Proyek Modern,8,7
+2026-11-02,Senin,Sains,Fisika Dasar untuk Teknik,10,14
+2026-11-03,Selasa,Teknologi,Struktur Data dan Algoritma,14,7
+2026-11-03,Selasa,Fiksi,Bumi Manusia,11,5
+2026-11-03,Selasa,Bisnis,Dasar Akuntansi Keuangan,9,7
+2026-11-03,Selasa,Sains,Statistika Terapan,7,14
+2026-11-04,Rabu,Teknologi,Basis Data Relasional,16,7
+2026-11-04,Rabu,Fiksi,Negeri 5 Menara,13,5
+2026-11-04,Rabu,Bisnis,Ekonomi Mikro,10,7
+2026-11-04,Rabu,Sains,Kalkulus Multivariabel,9,14
+2026-11-05,Kamis,Teknologi,Rekayasa Perangkat Lunak,11,7
+2026-11-05,Kamis,Fiksi,Cantik Itu Luka,8,5
+2026-11-05,Kamis,Bisnis,Kewirausahaan Digital,12,7
+2026-11-05,Kamis,Sains,Kimia Organik Ringkas,6,14
+2026-11-06,Jumat,Teknologi,Jaringan Komputer Praktis,13,7
+2026-11-06,Jumat,Fiksi,Pulang,14,5
+2026-11-06,Jumat,Bisnis,Pemasaran Konten,9,7
+2026-11-06,Jumat,Sains,Aljabar Linear,8,14
+2026-11-07,Sabtu,Teknologi,Pengantar Python Dasar,7,7
+2026-11-07,Sabtu,Fiksi,Laskar Pelangi,10,5
+2026-11-07,Sabtu,Bisnis,Manajemen Proyek Modern,5,7
+2026-11-07,Sabtu,Sains,Fisika Dasar untuk Teknik,6,14
